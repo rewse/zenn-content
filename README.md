@@ -36,7 +36,7 @@ npm run lint
 
 ```
 .
-├── .github/workflows/  # シークレットと脆弱性のスキャン
+├── .github/workflows/  # lint、シークレットと脆弱性のスキャン、Pullfrog
 ├── articles/           # 記事（<slug>.md）
 ├── books/              # 本（<slug>/config.yaml とチャプター）
 ├── images/             # 画像（<slug>/ ごとに配置）
