@@ -1,0 +1,35 @@
+# domutils 3.2.2 comes from zenn-cli > cheerio 1.2.0. The fix needs domutils
+# 4.1+, but cheerio-select 2.1.0 calls isTag, which domutils 4 removed, so an
+# npm override breaks cheerio. cheerio only parses the HTML of this
+# repository's own articles during `zenn preview`. Remove these entries once a
+# zenn-cli release ships a cheerio that depends on domutils 4.1+.
+
+[[IgnoredVulns]]
+id = "GHSA-42h4-gpjh-8xhf"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+[[IgnoredVulns]]
+id = "GHSA-5pwf-qwq7-cwxj"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+[[IgnoredVulns]]
+id = "GHSA-67qx-9g9r-35qr"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+[[IgnoredVulns]]
+id = "GHSA-f3vc-4w2g-4762"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+[[IgnoredVulns]]
+id = "GHSA-pvqx-4ghw-x6gp"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+[[IgnoredVulns]]
+id = "GHSA-qx47-vpjg-465w"
+ignoreUntil = 2027-03-31
+reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
