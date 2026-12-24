@@ -6,30 +6,30 @@
 
 [[IgnoredVulns]]
 id = "GHSA-42h4-gpjh-8xhf"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
 
 [[IgnoredVulns]]
 id = "GHSA-5pwf-qwq7-cwxj"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
 
 [[IgnoredVulns]]
 id = "GHSA-67qx-9g9r-35qr"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
 
 [[IgnoredVulns]]
 id = "GHSA-f3vc-4w2g-4762"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
 
 [[IgnoredVulns]]
 id = "GHSA-pvqx-4ghw-x6gp"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
 
 [[IgnoredVulns]]
 id = "GHSA-qx47-vpjg-465w"
-ignoreUntil = 2027-03-31
+effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
