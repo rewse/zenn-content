@@ -33,3 +33,18 @@ reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet release
 id = "GHSA-qx47-vpjg-465w"
 effectiveUntil = 2027-03-31
 reason = "domutils 3.2.2 under cheerio; fix needs domutils 4.1+, not yet released in cheerio"
+
+# textlint requires glob ^13.0.7 and runs on glob 14 only through an override,
+# so the glob 15 fixes for the next two advisories are out of reach. Both need
+# options that textlint does not pass: it calls globSync() with string ignore
+# patterns only.
+
+[[IgnoredVulns]]
+id = "GHSA-ph72-6qx5-m2gq"
+effectiveUntil = 2027-03-31
+reason = "textlint never calls glob with includeChildMatches: false"
+
+[[IgnoredVulns]]
+id = "GHSA-w4g8-mp59-hhc3"
+effectiveUntil = 2027-03-31
+reason = "textlint never passes a custom IgnoreLike with childrenIgnored() to glob"
